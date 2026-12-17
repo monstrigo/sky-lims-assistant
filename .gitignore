@@ -1,0 +1,40 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+.pgpass
+pgpass.conf
+
+# Python and IDEs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.idea/
+.vscode/
+build/
+dist/
+*.egg-info/
+.DS_Store
+Thumbs.db
+
+# Local results and archives
+*.log
+*.db
+*.sqlite*
+*.dump
+*.bak
+*.sql
+*.csv
+*.xlsx
+!Голосовой/пример.xlsx
+dictation.txt
+*.wav
+*.rar
+*.zip
